@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-28T13:39:35.457Z",
+    "date": "2026-11-29T01:10:33.745Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8776438c6bcb2c4221f9bbba768d73df09927be7"
+        "snapshotId": "b62179b86488ce5f37007e06a292b6638e1dcb93"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -28,7 +28,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d77a0b410d726f1835d53f7d1f84ec7c7b07cf45"
+        "snapshotId": "fce74a090170a23d592c8d6c62c357242f75bc3e"
       },
       {
         "id": "community-guidelines-en-youth-safety",
@@ -41,7 +41,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "037728f92c4d2aee30d9c45034efbc7d3882ca95"
+        "snapshotId": "622f01d5cfb381829b914bfba917dbf8288fa88c"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -67,7 +67,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "20693b7a382a3b64b28419f20446c4b9ca92e9bd"
+        "snapshotId": "0988b1233988cf3c21536d94ef78723f0ff1ecfd"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -106,7 +106,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e5a14d6ca8c28ce7b8fde6578f6b5810a0ba11b0"
+        "snapshotId": "512fe3526f2d2a906be296a3852c872816b889e8"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -160,12 +160,6 @@
         "mimeType": "text/html",
         "snapshotId": "e4137d35a260e38665322dd19ed40748867fb31f"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines?lang=en'",
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.tiktok.com/community-guidelines/en/regulated-commercial-activities/'"
-      ]
-    }
+    ]
   }
 }
