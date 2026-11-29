@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-17T00:56:11.358Z",
+    "date": "2026-11-29T13:37:35.468Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f000d96eddfcf0658423f2cd03e5b21e2436cbd1"
+        "snapshotId": "940f1c3d6c19db6f3c89f18858eee444fb7db938"
       },
       {
         "id": "hc-en-us-articles-360043071072",
@@ -29,7 +29,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "410349bf9824f6ecaf4ab0f2b3a72bf5e443feb8"
+        "snapshotId": "37b62b5532551acdd724d3a984a6690c9f36ff76"
       },
       {
         "id": "hc-en-us-articles-360043513151",
@@ -43,7 +43,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b9429a93128ecd19e47d6d7a2a4a15df011e566b"
+        "snapshotId": "12a8508a7e48caf65fa5ca909b542912d88e2b7c"
       },
       {
         "id": "hc-en-us-articles-360045715951",
@@ -57,7 +57,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "daf02c544cab4e6c78ec8a1e00f1f867f7f68980"
+        "snapshotId": "b1545adaaa9db9a31624fc1314c2f0f47cd9174d"
       },
       {
         "id": "hc-en-us-articles-360043504051",
@@ -71,7 +71,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9f7769ae9c946cff077ad9cae9e1c71e3a929292"
+        "snapshotId": "ca9111b44a55a847a3d7804d39bc4b7dffdb3d90"
       },
       {
         "id": "hc-en-us-articles-360043066412",
@@ -85,7 +85,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "089fd14528392cfabf049fddde4d2498d0a1815f"
+        "snapshotId": "6f5c521cc70b91b7a2ce9342d2bf71d2f17c2d3f"
       },
       {
         "id": "hc-en-us-articles-360043066452",
@@ -99,7 +99,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "81e27a556da414ca30d5816c73ce527640210bf4"
+        "snapshotId": "c67000344ccedf881d52813a075f17b415c8da43"
       },
       {
         "id": "hc-en-us-articles-360043513411",
@@ -113,7 +113,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "71401f04dc14a2b49f1696ba9f10a72119f1411a"
+        "snapshotId": "e1e3daef3252b2d72abcd478a56701da573e126e"
       },
       {
         "id": "hc-en-us-articles-360043075352",
@@ -127,7 +127,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "161a4cd053ec897c1a395451cbb6daf2b2ebb857"
+        "snapshotId": "bced2ff1dfaa6d1b9d3ba5cad5f2d6255afd8b30"
       },
       {
         "id": "hc-en-us-articles-360043075032",
@@ -141,7 +141,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "13a9e10fb03c6a10ad555c01330126ae0a948d19"
+        "snapshotId": "8c31f4e083c91acee5cde9f0432225f84f2d03a1"
       },
       {
         "id": "hc-en-us-articles-360043513471",
@@ -155,7 +155,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "51acebedfe8c65ce1dbf6491aedd1d27290940a1"
+        "snapshotId": "cd4135c3a823bcf264ab969d3ae73beda372b056"
       },
       {
         "id": "hc-en-us-articles-360043512931",
@@ -169,8 +169,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "594994172e211cf9c2a6ecfb6f41ba3054bbc008"
+        "snapshotId": "680ca2e4db280075a1edf55d3cd3050e7af8181b"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.reddithelp.com/hc/en-us/articles/360043075352'"
+      ]
+    }
   }
 }
