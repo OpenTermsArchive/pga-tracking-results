@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-52076730-5bcb-4faf-8855-538cb1e55376",
+  "runId": "ota-run-e307458c-c8d4-4e7a-b671-d2104829e047",
   "collectionId": "pga",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-02T00:30:18.223Z",
-    "endDate": "2026-12-02T01:33:25.438Z",
+    "startDate": "2026-12-02T12:30:20.741Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "6f2524ae41dd1d7485751d1354455492a47bb882",
@@ -14,22 +14,17 @@
     "terms": 121
   },
   "tracked": {
-    "ok": 119,
-    "failed": 2
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 121,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "YouTube",
-        "termsType": "Terms of Service"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
     "reasonChanges": []
   },
-  "transientErrors": 1
+  "transientErrors": 0
 }
