@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-01T13:34:43.191Z",
+    "date": "2026-12-02T00:30:21.742Z",
     "serviceName": "BeReal",
     "sourceDocuments": [
       {
@@ -13,11 +13,6 @@
         "mimeType": "text/html",
         "snapshotId": "dc72a7cd4a3a0730d03084c1fb0e80cb2a48323d"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://bereal.com/privacy-2/'"
-      ]
-    }
+    ]
   }
 }
