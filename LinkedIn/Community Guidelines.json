@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-02T01:33:25.311Z",
+    "date": "2026-12-02T12:48:41.820Z",
     "serviceName": "LinkedIn",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
           ".component-standaloneImage"
         ],
         "mimeType": "text/html",
-        "snapshotId": "17b81404aad6f8a195a547a5dd2a27a41d13b28d"
+        "snapshotId": "0f719d5d17a8739ac1bbb88c6b75254fa766b9b7"
       },
       {
         "id": "help-linkedin-answer-a1342756",
@@ -31,7 +31,7 @@
           "[data-test-selector*=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "45930620818818db05d9295ddae6a67c46fa3a9d"
+        "snapshotId": "a21e50467b3357c8a01dac4380c8fab1fd5a757f"
       },
       {
         "id": "help-linkedin-answer-137374",
@@ -47,7 +47,7 @@
           "[data-test-selector*=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "645d66855bc73a50fd915432351da0826749efb8"
+        "snapshotId": "44ee2438ed00b7b180f3f681e650df854ca13b1d"
       },
       {
         "id": "help-linkedin-answer-137376",
@@ -63,7 +63,7 @@
           "[data-test-selector*=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "6da2926179a7a2480aea20386e2833aef675f1d0"
+        "snapshotId": "00d1c2cfb49450269e3d3f20a4ded7e58d543dfa"
       },
       {
         "id": "help-linkedin-answer-137373",
@@ -79,7 +79,7 @@
           "[data-test-selector*=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "1ce1bbad593f54900d121ed0c7b5393a10c1136d"
+        "snapshotId": "0bbfdca0c2af60104359945c0bdf4afe5fec5ba2"
       },
       {
         "id": "help-linkedin-answer-137375",
@@ -95,7 +95,7 @@
           "[data-test-selector*=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "8b3e35cf97a4500acd7ae99a9cdf46f6dc59f105"
+        "snapshotId": "e523a25b2267f8ab6953cff505ea6ff089ea51aa"
       },
       {
         "id": "help-linkedin-answer-137371",
@@ -111,7 +111,7 @@
           "[data-test-selector*=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "fcc86dbba4e0686fbbc583585e1ae93529253257"
+        "snapshotId": "737009290eb1363ea025db6cfefb6f1a7b764e20"
       },
       {
         "id": "help-linkedin-answer-137377",
@@ -127,7 +127,7 @@
           "[data-test-selector*=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "b7113d2cebc9ec08a49692bd76c36e348f98a712"
+        "snapshotId": "2b8b063c0bd3f3f78da0e1161230fbfba4faea5e"
       },
       {
         "id": "help-linkedin-answer-137378",
@@ -143,7 +143,7 @@
           "[data-test-selector*=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "aef4fe8f257885fb80e9e5c3ad0a6b4f21e06c45"
+        "snapshotId": "d0e28e5a3bbd9387a19d30f7fb0e6e9b662b93ba"
       },
       {
         "id": "help-linkedin-answer-137370",
@@ -159,7 +159,7 @@
           "[data-test-selector*=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "11c1dbd132780a67f7341c5cd224f9af08601bc4"
+        "snapshotId": "60c560f9ab7a52c866cb74d50fa73f333a84f1c5"
       },
       {
         "id": "help-linkedin-answer-137372",
@@ -175,21 +175,8 @@
           "[data-test-selector*=\"relativeTime-container\"]"
         ],
         "mimeType": "text/html",
-        "snapshotId": "29549d668882850e0c6b556ba63870b730fa66c6"
+        "snapshotId": "1b57b7491eb273f86c8943aeeaffd0b5b53d7a54"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/137374'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/137376'",
-        "[fetch] Fetch failed: Received HTTP code 502 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/137373'",
-        "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/137375'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/137371'",
-        "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/137377'",
-        "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/137378'",
-        "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/137370'",
-        "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://www.linkedin.com/help/linkedin/answer/137372'"
-      ]
-    }
+    ]
   }
 }
