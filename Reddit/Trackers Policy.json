@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-14T00:52:31.794Z",
+    "date": "2026-12-02T12:52:41.538Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -17,8 +17,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "89ff3c394ca470590a89c32ac0134ba2b13b5ecd"
+        "snapshotId": "9015c775a1adb5375226e095cdef01a488a4f6d3"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\"main\"]\" has no match in the web page at 'https://www.reddit.com/policies/cookies'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
