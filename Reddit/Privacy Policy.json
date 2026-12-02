@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-14T00:52:19.730Z",
+    "date": "2026-12-02T12:52:29.857Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -15,8 +15,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8a6bc6be70d29ffe70d5a55f9a4f0afe509b39df"
+        "snapshotId": "9c930f0875df2b2f17713931ec0c13c5d2c848eb"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"main\" has no match in the web page at 'https://www.redditinc.com/policies/privacy-policy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
