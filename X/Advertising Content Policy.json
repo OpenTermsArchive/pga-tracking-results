@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-03T01:29:07.327Z",
+    "date": "2026-12-03T13:33:24.287Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -18,7 +18,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e2beeb01910dcc5fad2b3a06201ca552fb84bcbf"
+        "snapshotId": "9e838799f3f9180425360ef4e5ac966eb8e4f6b9"
       },
       {
         "id": "en-help-ads-policies-prohibited-content-policies-quality-policy",
@@ -34,7 +34,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8887f7f32edafc3b030d98231e5504a188b8a097"
+        "snapshotId": "1012a8d0eb22514254d97fdd5e64575bb9840414"
       },
       {
         "id": "en-help-ads-policies-ads-content-policies-prohibited-content-for-minors",
@@ -50,7 +50,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "739995b089be236f2ccde68f3adf37ad8389590b"
+        "snapshotId": null
       },
       {
         "id": "en-help-ads-policies-ads-content-policies-unacceptable-content",
@@ -65,8 +65,8 @@
           "button"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "8f2939c2db8f55d39dfe338f26f729f4a97133a9"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "en-help-ads-policies-ads-content-policies-weapons-and-weapon-accessories",
@@ -82,7 +82,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a1b8fa2ca9c06b50e9b02a93264e8d1bb62ff281"
+        "snapshotId": "5cfff67726f5b00bd7b2687db20a8114f8ebcd30"
       },
       {
         "id": "en-help-ads-policies-ads-content-policies-adult-or-sexual-products-and-services",
@@ -98,7 +98,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4394c816595cfd76f8061e46902ad76af74f1e34"
+        "snapshotId": "0a2f4fc2a51a0b466dc68dd333e82d37dcae768c"
       },
       {
         "id": "en-help-ads-policies-ads-content-policies-alcohol-content",
@@ -114,7 +114,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d6cc2e67d902c92dcf251ac73fe0c69fa1eac1df"
+        "snapshotId": "7608792d938903d5d5677967f551cee9821daa28"
       },
       {
         "id": "en-help-ads-policies-ads-content-policies-drugs-and-drug-paraphernalia",
@@ -129,8 +129,8 @@
           "button"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "928d2cad4d2b4fa3530c52ea862ac776cfeb1205"
       },
       {
         "id": "en-help-ads-policies-ads-content-policies-financial-services",
@@ -146,7 +146,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "db40b20aeb3599727e5419de537ec887cd047d6e"
+        "snapshotId": null
       },
       {
         "id": "en-help-ads-policies-ads-content-policies-gambling-content",
@@ -162,7 +162,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3fe275b3d9b145f4594422d1c407fab68df4eb99"
+        "snapshotId": null
       },
       {
         "id": "en-help-ads-policies-ads-content-policies-healthcare",
@@ -178,7 +178,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "93afd4db051d39b252b8efe84a005245dc543621"
+        "snapshotId": null
       },
       {
         "id": "en-help-ads-policies-ads-content-policies-political-content",
@@ -194,7 +194,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e51a40fe1b901dc763adc810bff20bcb50506a85"
+        "snapshotId": null
       },
       {
         "id": "en-help-ads-policies-ads-content-policies-tobacco-and-tobacco-accessories",
@@ -210,11 +210,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bbafac97360fe8597e56f6a4ebd690e9d04fab2e"
+        "snapshotId": "162a93a68e276b946c86d25708cfef560210c2ec"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://business.x.com/en/help/ads-policies/ads-content-policies/drugs-and-drug-paraphernalia'"
+      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://business.x.com/en/help/ads-policies/ads-content-policies/unacceptable-content'"
     ]
   }
 }
