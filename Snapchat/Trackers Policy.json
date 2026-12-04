@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-14T01:03:56.144Z",
+    "date": "2026-12-04T13:04:19.782Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -9,9 +9,12 @@
         "fetch": "https://www.snap.com/en-GB/cookie-policy/",
         "select": "[data-testid=\"page\"]",
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "0e779de57b8042558378b2b05d6978e02478dbbe"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: net::ERR_CONNECTION_RESET at https://www.snap.com/en-GB/cookie-policy/"
     ]
   }
 }
