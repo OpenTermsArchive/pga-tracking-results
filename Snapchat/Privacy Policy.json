@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-14T01:03:52.015Z",
+    "date": "2026-12-04T13:04:18.839Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -11,9 +11,12 @@
           "[data-testid=\"page\"]"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "dd545745ec8f2ceaa04dc9f0b691055c781bb2bf"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: net::ERR_SOCKET_NOT_CONNECTED at https://www.snap.com/en-GB/privacy/privacy-policy"
     ]
   }
 }
