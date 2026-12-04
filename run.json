@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-c3585eb6-dd38-4c47-b6bf-3a2716be1f4b",
+  "runId": "ota-run-ecf5711e-e47b-4dd7-a4d4-ae53fc458b25",
   "collectionId": "pga",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-03T12:30:24.475Z",
-    "endDate": "2026-12-03T13:34:32.209Z",
+    "startDate": "2026-12-04T00:30:18.492Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "6f2524ae41dd1d7485751d1354455492a47bb882",
@@ -14,40 +14,17 @@
     "terms": 121
   },
   "tracked": {
-    "ok": 114,
-    "failed": 7
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 121,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Reddit",
-        "termsType": "Advertising Content Policy"
-      },
-      {
-        "serviceId": "YouTube",
-        "termsType": "Copyright Claims Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "YouTube",
-        "termsType": "Terms of Service"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "X",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "X",
-        "termsType": "Advertising Content Policy"
-      }
-    ]
+    "newFailures": [],
+    "recoveries": [],
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
