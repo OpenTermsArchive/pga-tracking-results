@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-29T01:10:33.745Z",
+    "date": "2026-12-04T13:40:57.884Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -14,8 +14,8 @@
           "img"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "b62179b86488ce5f37007e06a292b6638e1dcb93"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -28,7 +28,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "fce74a090170a23d592c8d6c62c357242f75bc3e"
+        "snapshotId": null
       },
       {
         "id": "community-guidelines-en-youth-safety",
@@ -41,7 +41,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "622f01d5cfb381829b914bfba917dbf8288fa88c"
+        "snapshotId": null
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -54,7 +54,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5cdbece496905e0db5bd0b3b46cc4e74e3d365b6"
+        "snapshotId": null
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -67,7 +67,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0988b1233988cf3c21536d94ef78723f0ff1ecfd"
+        "snapshotId": null
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -80,7 +80,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "cacb6ae739ca1a7f9d5403d80c196c44ab96faba"
+        "snapshotId": null
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -93,7 +93,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2ba192afe6c3dee2a3a85808f58e56adb0f3c12c"
+        "snapshotId": null
       },
       {
         "id": "community-guidelines-en-regulated-commercial-activities",
@@ -105,8 +105,8 @@
           "img"
         ],
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "512fe3526f2d2a906be296a3852c872816b889e8"
+        "mimeType": null,
+        "snapshotId": null
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -119,7 +119,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e1af1bfd86370f496da9045cdf96f361d06a1e19"
+        "snapshotId": null
       },
       {
         "id": "community-guidelines-en-fyf-standards",
@@ -132,7 +132,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f836574d52d44833ac9801e6203ff5973c7d8bfa"
+        "snapshotId": "243f052927e4d3e52ec620ec3c76b79efc921927"
       },
       {
         "id": "community-guidelines-en-accounts-features",
@@ -145,7 +145,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d52b93f01db58459a487411634b98573639b3c3b"
+        "snapshotId": null
       },
       {
         "id": "community-guidelines-en-enforcement",
@@ -158,8 +158,12 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e4137d35a260e38665322dd19ed40748867fb31f"
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines?lang=en'",
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/community-guidelines/en/regulated-commercial-activities/'"
     ]
   }
 }
