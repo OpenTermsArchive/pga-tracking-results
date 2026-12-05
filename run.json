@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-1067a46e-dd0c-4fd6-a109-96188b14cb7a",
+  "runId": "ota-run-0adfe4a4-672d-45bc-aec9-7aa365afac5e",
   "collectionId": "pga",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-04T12:30:21.309Z",
-    "endDate": "2026-12-04T13:40:57.995Z",
+    "startDate": "2026-12-05T00:30:18.033Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "6f2524ae41dd1d7485751d1354455492a47bb882",
@@ -14,32 +14,15 @@
     "terms": 121
   },
   "tracked": {
-    "ok": 113,
-    "failed": 8
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 121,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Snapchat",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "TikTok",
-        "termsType": "Community Guidelines"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
     "reasonChanges": []
   },
