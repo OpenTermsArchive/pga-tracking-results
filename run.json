@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-05T00:30:18.033Z",
-    "endDate": null,
+    "endDate": "2026-12-05T01:31:35.413Z",
     "engineVersion": "17.0.1",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "6f2524ae41dd1d7485751d1354455492a47bb882",
@@ -14,16 +14,33 @@
     "terms": 121
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 117,
+    "failed": 4
   },
   "coverage": {
-    "processed": 0,
+    "processed": 121,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [],
+    "recoveries": [
+      {
+        "serviceId": "Snapchat",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "Snapchat",
+        "termsType": "Privacy Policy"
+      },
+      {
+        "serviceId": "Snapchat",
+        "termsType": "Trackers Policy"
+      },
+      {
+        "serviceId": "TikTok",
+        "termsType": "Community Guidelines"
+      }
+    ],
     "reasonChanges": []
   },
   "transientErrors": 0
