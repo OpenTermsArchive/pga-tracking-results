@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-04T13:04:17.906Z",
+    "date": "2026-12-05T01:04:11.435Z",
     "serviceName": "Snapchat",
     "sourceDocuments": [
       {
@@ -15,12 +15,9 @@
           "hr"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "c2171c9b55f52b9c73e13dcc9bc2218ef1b357c8"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: net::ERR_CONNECTION_RESET at https://www.snap.com/en-GB/terms"
     ]
   }
 }
