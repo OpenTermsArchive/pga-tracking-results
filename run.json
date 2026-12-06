@@ -1,33 +1,28 @@
 {
-  "runId": "ota-run-54c0b0d2-7b0d-42bc-b8d0-c341fc684d35",
+  "runId": "ota-run-2ebf8d57-8e23-4d3b-a9c5-6df84fd479b9",
   "collectionId": "pga",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-05T12:30:18.723Z",
-    "endDate": "2026-12-05T13:38:31.210Z",
+    "startDate": "2026-12-06T00:30:18.221Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
-    "commit": "6f2524ae41dd1d7485751d1354455492a47bb882",
+    "commit": "6f361bf9f10bb5516109605189ad47d9d34299eb",
     "services": 26,
     "terms": 121
   },
   "tracked": {
-    "ok": 116,
-    "failed": 5
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 121,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "TikTok",
-        "termsType": "Community Guidelines"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
     "reasonChanges": []
   },
