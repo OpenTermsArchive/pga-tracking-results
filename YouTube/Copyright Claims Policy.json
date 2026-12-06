@@ -1,13 +1,13 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-03T13:33:29.784Z",
+    "date": "2026-12-06T01:32:02.692Z",
     "serviceName": "YouTube",
     "sourceDocuments": [
       {
         "id": "intl-en_be-howyoutubeworks-policies-copyright",
         "fetch": "https://www.youtube.com/intl/en_be/howyoutubeworks/policies/copyright/",
-        "select": ".yt-main.copyright",
+        "select": "main",
         "remove": [
           ".ytr-hero__eyebrow",
           ".ytr-link > svg",
@@ -15,14 +15,14 @@
           "section.hero-section .lb-grid__cell--span-12",
           "img",
           "svg",
-          ".mobile-only"
+          ".mobile-only",
+          ".glue-jumplinks__list",
+          "#explore-more"
         ],
+        "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f1be8b78fce762d1158cdf366c8e6980ebb04d9b"
+        "snapshotId": "d0bf7a73dda9763ae30b13c23c703975f08b2552"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \".yt-main.copyright\" has no match in the web page at 'https://www.youtube.com/intl/en_be/howyoutubeworks/policies/copyright/'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
