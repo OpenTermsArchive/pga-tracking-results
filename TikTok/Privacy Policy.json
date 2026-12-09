@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-27T01:06:35.484Z",
+    "date": "2026-12-09T13:37:52.228Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8397062c20c949da5d305574ab2a4b2f0bbc0ef7"
+        "snapshotId": "a7e51133ce29729ed0c0b1af4a8647873cca75c1"
       },
       {
         "id": "legal-page-global-childrens-privacy-policy-en",
@@ -30,8 +30,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d87b43a907300a1531e934527bf4e50157a8237d"
+        "snapshotId": "ee3a06af6dc272c9a41ad74b9f4c160f4e0bb393"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".policy-title\",\"section.content\"]\" has no match in the web page at 'https://www.tiktok.com/legal/privacy-policy-eea?lang=en'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
