@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-08T13:40:12.832Z",
+    "date": "2026-12-09T01:12:43.525Z",
     "serviceName": "Twitch",
     "sourceDocuments": [
       {
@@ -15,11 +15,6 @@
         "mimeType": "text/html",
         "snapshotId": "80cbefb8ef38d6a88664f2f1e4b32161793e74b0"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.twitch.tv/p/en/legal/terms-of-service/'"
-      ]
-    }
+    ]
   }
 }
