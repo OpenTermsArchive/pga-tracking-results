@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-11T00:30:22.477Z",
-    "endDate": null,
+    "endDate": "2026-12-11T01:32:53.293Z",
     "engineVersion": "17.0.1",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "6f361bf9f10bb5516109605189ad47d9d34299eb",
@@ -14,16 +14,21 @@
     "terms": 121
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 119,
+    "failed": 2
   },
   "coverage": {
-    "processed": 0,
+    "processed": 121,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [],
+    "recoveries": [
+      {
+        "serviceId": "Reddit",
+        "termsType": "Trackers Policy"
+      }
+    ],
     "reasonChanges": []
   },
   "transientErrors": 0
