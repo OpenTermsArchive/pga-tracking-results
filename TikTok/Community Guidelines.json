@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-09T13:42:17.399Z",
+    "date": "2026-12-11T01:10:59.725Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c3a3131fc2eac3e48f3e698c6b823cf488a5a09c"
+        "snapshotId": "16972d79305780b0f2eb8048d0a1b8e88e616e23"
       },
       {
         "id": "community-guidelines-en-community-principles",
@@ -28,7 +28,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3f5a994d03f7d6b1ea33ec402858ead1622a83b0"
+        "snapshotId": "7235196cd0198544a23a963b7255975a7f3a0411"
       },
       {
         "id": "community-guidelines-en-youth-safety",
@@ -41,7 +41,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "0edd0e0e7473ae600013485e0d61f812252b20b4"
+        "snapshotId": "3be5a3c953b8b2bd87a384c4600b38f2cbed08a2"
       },
       {
         "id": "community-guidelines-en-safety-civility",
@@ -54,7 +54,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c1619f77964b7a5cb223b416ca8325884afd4128"
+        "snapshotId": "161723bd9294445fdc41efc37a3b371cb48daf90"
       },
       {
         "id": "community-guidelines-en-mental-behavioral-health",
@@ -67,7 +67,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b92886abec54c206cfb10a16e9d4abc87e306b0d"
+        "snapshotId": "c4520b9075a00a877854b490c18f92810ea1d771"
       },
       {
         "id": "community-guidelines-en-sensitive-mature-themes",
@@ -80,7 +80,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "84008855e50f73e85c1a70e6fd4d4c8b49a22b74"
+        "snapshotId": "05afdd50ee55b01b9a3b0418c131fb568859416f"
       },
       {
         "id": "community-guidelines-en-integrity-authenticity",
@@ -93,7 +93,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1bb2bb7f8fe713b89887f7c1e8cc822fc8bdb939"
+        "snapshotId": "8b2625546a86c11f208cb1728f45a0bfa580e4dc"
       },
       {
         "id": "community-guidelines-en-regulated-commercial-activities",
@@ -106,7 +106,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "468bfa9862d064bb2b35d0ca56cd7d5c8ac9cc9f"
+        "snapshotId": "f8fd60f39963dbac2f422ef968086616482d73fa"
       },
       {
         "id": "community-guidelines-en-privacy-security",
@@ -119,7 +119,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1cf815b1f1a32387b5e4c24b33de9a43242a3ef7"
+        "snapshotId": "6fb97888a13ac26173a19ff026f7bc583abc9f26"
       },
       {
         "id": "community-guidelines-en-fyf-standards",
@@ -132,7 +132,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d431489b53e8b92b2aae6ae269dda24a1dc8a243"
+        "snapshotId": "f78f25c86284efde9f2a14c2565cf12470bcb987"
       },
       {
         "id": "community-guidelines-en-accounts-features",
@@ -145,7 +145,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c1c8376505575bca4519b523c1141cb9d9bb37e8"
+        "snapshotId": "e4345688b0bdf455b31656f00b2116565dc3646b"
       },
       {
         "id": "community-guidelines-en-enforcement",
@@ -158,13 +158,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "bff6b59b8a633e396d2109a84abfeeb31a6b9d73"
+        "snapshotId": "c83ad4050b24f91b17a03911b0cea66ac519aaab"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: net::ERR_NAME_NOT_RESOLVED at https://www.tiktok.com/community-guidelines?lang=en"
-      ]
-    }
+    ]
   }
 }
