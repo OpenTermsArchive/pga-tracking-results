@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-11-16T13:21:05.950Z",
+    "date": "2026-12-12T13:37:37.932Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -17,7 +17,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9b8478b5c3b08f53df07e888ef6a038bbe39b80b"
+        "snapshotId": "947d3594d628eb89f7e3cecca64bb575648e19a9"
       },
       {
         "id": "developer-terms-policy",
@@ -32,7 +32,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b864cb9c83ce5c9ad3f3de611418170269b86988"
+        "snapshotId": "4284c83580bb21384fef028eba7952116ba7100d"
       },
       {
         "id": "developer-terms-ads-api-agreement",
@@ -47,7 +47,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "dbcd030cb0328c2f503d5afc4760dcbd69f24823"
+        "snapshotId": "c3e9763bdc881f529e34c1c5a3a4379e96d31580"
       },
       {
         "id": "developer-terms-ppu-agreement",
@@ -62,7 +62,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c74b7bd7b593ce8d24e8815febe90a67bc884726"
+        "snapshotId": "6d9456199b12c9a822feaad0cb74cc5209cd39ce"
       },
       {
         "id": "developer-terms-restricted-use-cases",
@@ -77,7 +77,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2d1b0749b883643935cd99ed0fb282629a2cca1f"
+        "snapshotId": "b3222aa62ed9777d4e0562a3a0fae5b3ac7b65be"
       },
       {
         "id": "developer-terms-geo-guidelines",
@@ -92,7 +92,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "040fd61fde78f3104b0ccdb6c1555357f604bfce"
+        "snapshotId": "eb8a45175ddd4bdc09d8c8ca32fd1b288cf48488"
       },
       {
         "id": "developer-terms-display-requirements",
@@ -107,8 +107,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e7d2d1adf6f7408f050139e47bcd7ce3fd9e2745"
+        "snapshotId": "7cde59e4df015dce744a01e48834269b29ae2da9"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://docs.x.com/developer-terms/restricted-use-cases'"
+      ]
+    }
   }
 }
