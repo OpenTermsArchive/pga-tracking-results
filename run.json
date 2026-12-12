@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-83d7d9ac-ab26-45a7-a63d-b3533ee85c74",
+  "runId": "ota-run-41d6e7e6-12ed-40af-8549-7ce53fcd93c2",
   "collectionId": "pga",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-12T00:30:21.720Z",
-    "endDate": "2026-12-12T01:32:24.656Z",
+    "startDate": "2026-12-12T12:30:19.778Z",
+    "endDate": null,
     "engineVersion": "17.0.1",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "6f361bf9f10bb5516109605189ad47d9d34299eb",
@@ -14,20 +14,15 @@
     "terms": 121
   },
   "tracked": {
-    "ok": 119,
-    "failed": 2
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 121,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Reddit",
-        "termsType": "Privacy Policy"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
     "reasonChanges": []
   },
