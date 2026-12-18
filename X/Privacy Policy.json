@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-14T01:16:15.750Z",
+    "date": "2026-12-18T01:16:16.535Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -20,15 +20,18 @@
           ".twtr-hidden--lg"
         ],
         "mimeType": "text/html",
-        "snapshotId": "46170a50705537ebd5e3c478cdd31fe94b861af1"
+        "snapshotId": "67610dbb3a169006d5826e7e3ad9f065c1726869"
       },
       {
         "id": "en",
         "fetch": "https://gdpr.x.com/en.html",
         "select": "main",
         "mimeType": "text/html",
-        "snapshotId": "c29e12a4417ea540bbda8eeb839932633218f7dc"
+        "snapshotId": "69275e3253b20a49f8f016d5b3911576da44535a"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"main[id=twtr-main]\" has no match in the web page at 'https://x.com/en/privacy'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
