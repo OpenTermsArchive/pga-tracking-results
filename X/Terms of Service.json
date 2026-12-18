@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-14T01:16:08.243Z",
+    "date": "2026-12-18T01:16:10.313Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -22,8 +22,11 @@
           ".twtr-hidden--lg"
         ],
         "mimeType": "text/html",
-        "snapshotId": "38ac3bf985c78f377c1cdb83c8c8b826e6eca035"
+        "snapshotId": "a5454fd67bb0942da232400d5c27ba54ade86fd1"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\"main[id=twtr-main]\"]\" has no match in the web page at 'https://x.com/tos'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
