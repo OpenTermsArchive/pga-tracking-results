@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-11-14T01:10:41.729Z",
+    "date": "2026-12-19T01:10:57.801Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -17,7 +17,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b129b9b50f8cda3467e3b11f4f8678e7aba4e1b8"
+        "snapshotId": "31678eaf46d16f901e4da25882c0a101367bb673"
       },
       {
         "id": "legal-page-global-shop-law-enforcement-regulatory-disclosure-guidelines-en",
@@ -32,8 +32,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "5923712f9b1ed89a01901b59e8dcf6db025f068b"
+        "snapshotId": "3cfdbfa06d2965db1b78da44473719ef8f842af4"
       }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\"main\"]\" has no match in the web page at 'https://www.tiktok.com/legal/page/global/shop-law-enforcement-regulatory-disclosure-guidelines/en'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
