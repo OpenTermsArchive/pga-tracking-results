@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-20T01:33:51.148Z",
+    "date": "2026-12-20T13:15:25.244Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -34,12 +34,6 @@
         "mimeType": "text/html",
         "snapshotId": "e0a5d3520886c7ca14ce5e9da20e37507d53a44d"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/legal/law-enforcement?lang=en'",
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.tiktok.com/legal/page/global/shop-law-enforcement-regulatory-disclosure-guidelines/en'"
-      ]
-    }
+    ]
   }
 }
