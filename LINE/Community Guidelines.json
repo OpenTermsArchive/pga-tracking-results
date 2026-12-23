@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-23T00:48:22.153Z",
+    "date": "2026-12-23T12:49:16.976Z",
     "serviceName": "LINE",
     "sourceDocuments": [
       {
@@ -13,12 +13,9 @@
         "remove": [
           "[class*=FnReadMoreBtn]"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "69501a286511d67054e3691e42d92e0df5d57b9b"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 408 when trying to fetch 'https://linecorp.com/en/safety/contributionStandard'"
     ]
   }
 }
