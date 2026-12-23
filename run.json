@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-151945df-1b2b-4f73-96d9-e637b990b665",
+  "runId": "ota-run-8952ba74-7830-4953-aa7a-2113bf3be78c",
   "collectionId": "pga",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-23T00:30:22.080Z",
-    "endDate": "2026-12-23T01:31:28.519Z",
+    "startDate": "2026-12-23T12:30:23.047Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "a3436760e044e4a8cc3bfabeaa1595251b7bc271",
@@ -14,20 +14,15 @@
     "terms": 121
   },
   "tracked": {
-    "ok": 117,
-    "failed": 4
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 121,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "LINE",
-        "termsType": "Community Guidelines"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
     "reasonChanges": []
   },
