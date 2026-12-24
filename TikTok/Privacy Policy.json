@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-19T13:11:06.689Z",
+    "date": "2026-12-24T13:35:01.484Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a8612df8a4eb6c20647180095911dc2603f2a571"
+        "snapshotId": "b61bbc5aa3c4fe6d67fb36c87f8cbfdcd074ae27"
       },
       {
         "id": "legal-page-global-childrens-privacy-policy-en",
@@ -30,8 +30,14 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "be302e1c292d406831a316dfc80cd0e0a0e74158"
+        "snapshotId": "9c57f28c8e2aa6b54e7e9b5a0a4ef67e8ebedb9e"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: net::ERR_NAME_NOT_RESOLVED at https://www.tiktok.com/legal/privacy-policy-eea?lang=en",
+        "[fetch] Fetch failed: net::ERR_NAME_NOT_RESOLVED at https://www.tiktok.com/legal/page/global/childrens-privacy-policy/en"
+      ]
+    }
   }
 }
