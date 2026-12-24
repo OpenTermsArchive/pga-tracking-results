@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-24T01:33:25.477Z",
+    "date": "2026-12-24T12:56:05.079Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ff61f8aeb6611dee4c1f6a7086b702a6c11ac2c9"
+        "snapshotId": "502c3b97eb47595e87dfec2d125d54d010203fef"
       },
       {
         "id": "hc-en-us-articles-360043071072",
@@ -43,7 +43,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c556e5aad1d94c3d41336f604cc8cf3b4e5966b0"
+        "snapshotId": "95a449bbf90ebc77f94ef5256a9d7e15667d8513"
       },
       {
         "id": "hc-en-us-articles-360045715951",
@@ -57,7 +57,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2f9c89e4b08cc7f076c9a3ab6cdbe58942d7a98f"
+        "snapshotId": "2cd6a6d3e5bcea3dedc20ce970f773b9326234be"
       },
       {
         "id": "hc-en-us-articles-360043504051",
@@ -71,7 +71,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "093263bc192fbb4ee6a1ad45e1b1b89418d133c2"
+        "snapshotId": "49e41132a220dfcb8d141c4412bf32bb8b2dbcae"
       },
       {
         "id": "hc-en-us-articles-360043066412",
@@ -85,7 +85,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "525dc7cd62ddc5b937ac375f2abeddcc43ce381a"
+        "snapshotId": "1e879a3ce4ae7aba8f84b686f6a2de7b26e48515"
       },
       {
         "id": "hc-en-us-articles-360043066452",
@@ -113,7 +113,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "581781f2a2c5904145e9c027d01607d1f08a6142"
+        "snapshotId": "4afaf936915545da1ae00d436645fec4b8136656"
       },
       {
         "id": "hc-en-us-articles-360043075352",
@@ -127,7 +127,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "27f6365f141107955b0b64c7aec7b0f2a792a2d3"
+        "snapshotId": "3c3914e8b29ffb0209c1f1cd61ff5c06bb467aa2"
       },
       {
         "id": "hc-en-us-articles-360043075032",
@@ -141,7 +141,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "aa9a666f335f33778cdbc9e39d5cc7486cce84b4"
+        "snapshotId": "f8b3ecb265c756e9faa11307c3eeb74141e6c784"
       },
       {
         "id": "hc-en-us-articles-360043513471",
@@ -155,7 +155,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "1692f344727538faae3c588415107b6d7c2ef263"
+        "snapshotId": "9e4f5891b89f4324af081e167467e101ab478c43"
       },
       {
         "id": "hc-en-us-articles-360043512931",
@@ -171,20 +171,6 @@
         "mimeType": "text/html",
         "snapshotId": "d96afb357901f2cf685846f2b19922f4ad350a03"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.reddithelp.com/hc/en-us/articles/360043071072'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.reddithelp.com/hc/en-us/articles/360043513151'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.reddithelp.com/hc/en-us/articles/360045715951'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.reddithelp.com/hc/en-us/articles/360043504051'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.reddithelp.com/hc/en-us/articles/360043066412'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.reddithelp.com/hc/en-us/articles/360043066452'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.reddithelp.com/hc/en-us/articles/360043513411'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.reddithelp.com/hc/en-us/articles/360043075352'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.reddithelp.com/hc/en-us/articles/360043075032'",
-        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://www.reddithelp.com/hc/en-us/articles/360043512931'"
-      ]
-    }
+    ]
   }
 }
