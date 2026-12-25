@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-24T13:35:01.484Z",
+    "date": "2026-12-25T01:07:37.622Z",
     "serviceName": "TikTok",
     "sourceDocuments": [
       {
@@ -16,7 +16,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b61bbc5aa3c4fe6d67fb36c87f8cbfdcd074ae27"
+        "snapshotId": "e370fb40b9b42cc235772cb2b2cdfb89253fce1c"
       },
       {
         "id": "legal-page-global-childrens-privacy-policy-en",
@@ -30,14 +30,11 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9c57f28c8e2aa6b54e7e9b5a0a4ef67e8ebedb9e"
+        "snapshotId": "47c5f7fd5f81d7c900b02b162df4e2ad334123b6"
       }
     ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: net::ERR_NAME_NOT_RESOLVED at https://www.tiktok.com/legal/privacy-policy-eea?lang=en",
-        "[fetch] Fetch failed: net::ERR_NAME_NOT_RESOLVED at https://www.tiktok.com/legal/page/global/childrens-privacy-policy/en"
-      ]
-    }
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".policy-title\",\"section.content\"]\" has no match in the web page at 'https://www.tiktok.com/legal/privacy-policy-eea?lang=en'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+    ]
   }
 }
