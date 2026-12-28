@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-81d468ac-3b19-428d-9c8b-e4a79832b293",
+  "runId": "ota-run-b18b6ec2-1a3c-42f3-bec0-103cdfd8ee87",
   "collectionId": "pga",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-28T00:30:17.308Z",
-    "endDate": "2026-12-28T01:32:54.508Z",
+    "startDate": "2026-12-28T12:30:18.662Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "a3436760e044e4a8cc3bfabeaa1595251b7bc271",
@@ -14,25 +14,16 @@
     "terms": 121
   },
   "tracked": {
-    "ok": 118,
-    "failed": 3
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 121,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [
-      {
-        "serviceId": "Reddit",
-        "termsType": "Trackers Policy"
-      },
-      {
-        "serviceId": "TikTok",
-        "termsType": "Privacy Policy"
-      }
-    ],
+    "recoveries": [],
     "reasonChanges": []
   },
   "transientErrors": 0
