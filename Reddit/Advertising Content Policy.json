@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-28T13:44:36.849Z",
+    "date": "2026-12-29T01:03:24.197Z",
     "serviceName": "Reddit",
     "sourceDocuments": [
       {
@@ -15,7 +15,7 @@
         "remove": "li",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6ea62e1bb6cad5d9a7d2d36a0bc62d08ea7ed7e8"
+        "snapshotId": "e7636c1fc23b313b49417b1c84feca1cc9db2f4e"
       },
       {
         "id": "s-article-adult-content",
@@ -30,7 +30,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f4d6d05254562c3d80c44615851f8645fa62009c"
+        "snapshotId": "21c7d6a0dac5753e7265fb573895e4edee110521"
       },
       {
         "id": "s-article-alcohol-policy",
@@ -45,7 +45,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "7d3a69729d10e9ea3724a5380a7e038c8fc97eb2"
+        "snapshotId": "13b761e1ace57d62a242830fde8f65548c8e07bc"
       },
       {
         "id": "s-article-counterfeit-goods-policy",
@@ -60,7 +60,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "57fad94321364b3b6ff9e0d556269755b7efcab5"
+        "snapshotId": "7144f61ca073e0ce6741aa75f46d1f7a6a958481"
       },
       {
         "id": "s-article-dating-services-policy",
@@ -75,7 +75,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "97ccd18274bf23259a44090cd54ed63a90bf0b92"
+        "snapshotId": "8203eecbf96b88484b7293a812dd271c7bc44906"
       },
       {
         "id": "s-article-deceptive-untrue-or-misleading-advertising-policy",
@@ -90,7 +90,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3a6705b9a65618c2d79ed50e907163d4eea47986"
+        "snapshotId": "912464cb23e5c75a885b47fa4e72eedb617b9f03"
       },
       {
         "id": "s-article-dynamic-product-ads-policy",
@@ -105,7 +105,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "16bc08f94356e9a6cbfbbf2bdb7eb9b9a47869cd"
+        "snapshotId": "4468ed9c69d8013f8ddae22389bf6caacdf5cb98"
       },
       {
         "id": "s-article-Reddit-Advertising-Policy-Editorial-Requirements",
@@ -120,7 +120,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "692290727b0a012edc83d15fec9a3fe2948b285f"
+        "snapshotId": "82fa3dbc92421ae2b692ea5f35369737a9611867"
       },
       {
         "id": "s-article-financial-cryptocurrency-products-and-services-policy",
@@ -135,7 +135,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "d614d262ba077ec0409db978bdaa4cf571e61596"
+        "snapshotId": "6bc1e23cc7aa906ce9d114a9378ce22028af7e69"
       },
       {
         "id": "s-article-gambling-and-gaming-related-services-policy",
@@ -150,7 +150,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ab8d8248ac79b8ef43ec7aed36fe5a85246c8ab9"
+        "snapshotId": "84b13cf041cc45f2c325b3219c0842b32a05f2b5"
       },
       {
         "id": "s-article-healthcare-products-and-services-policy",
@@ -165,7 +165,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f0f6691cc9a9a45a53be8eda2cfd10864aff39b1"
+        "snapshotId": "240973bb6e957cbb7982924c5ae125a4a20c1386"
       },
       {
         "id": "s-article-high-fat-salt-sugar-food-and-drinks-policy",
@@ -180,7 +180,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "be3db9200e7cf2e6ece351453d8c083161ba9c67"
+        "snapshotId": "3af7fb072b2de70564c7119407520e05c31178dd"
       },
       {
         "id": "s-article-inappropriate-content-policy",
@@ -195,7 +195,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f63d64836be6cb640362fc5b358c1ce1f4188838"
+        "snapshotId": "908241568304c43f1677dc08f01f2bd4e253f721"
       },
       {
         "id": "s-article-lead-generation-ads-policy",
@@ -210,7 +210,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f5391e064d0b2a9a84a586dc95dfe6af4bbd9686"
+        "snapshotId": "cee1b449adcfa651f81313f87e1d7585a4b80416"
       },
       {
         "id": "s-article-live-animals-and-animal-products-policy",
@@ -225,7 +225,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "db17bd65d720fcaedbd8e0645a6496a8c6efac09"
+        "snapshotId": "b2295bf753f88b0dd4998e80eac138275618eded"
       },
       {
         "id": "s-article-political-advertisements-policy",
@@ -240,7 +240,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "02787e42f06c34f3afcdf6b9d961efdbf34ff555"
+        "snapshotId": "574d17910e69438fd00fa3b3990c6aeb218eab8a"
       },
       {
         "id": "s-article-products-or-services-that-facilitate-illegal-fraudulent-or-misleading-activity-policy",
@@ -255,7 +255,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "a06c08432f188bf40c5914678df980976d159677"
+        "snapshotId": "3c35425444fcee69c806a750b8f8cb6735e81f47"
       },
       {
         "id": "s-article-recreational-drugs-policy",
@@ -270,7 +270,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "28fd37df5f8838a8e29ea472c3d54fd725aef55a"
+        "snapshotId": "c05791ea37858d967e9460a1ad2843092787fe7f"
       },
       {
         "id": "s-article-Reddit-Advertising-Policy-Targeting-Guidelines",
@@ -285,7 +285,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "83fc00f8b3ca5a151987a50cdc8a16895b395ddc"
+        "snapshotId": "e941deb4d700e3150f97fb7799d2cc23c98994b8"
       },
       {
         "id": "s-article-third-party-rights-policy",
@@ -300,7 +300,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8f18588bfcbc6e8bc6f09c4b74a84fd725e9b08b"
+        "snapshotId": "fdde5282b08e03455023b176220c8fc44608c34b"
       },
       {
         "id": "s-article-tobacco-policy",
@@ -315,7 +315,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "dd59297ff0fcdda4bdba253b1e0facb246c30ef1"
+        "snapshotId": "2b7e77c85626ec2278a8befad8197805fe4c1d38"
       },
       {
         "id": "s-article-unofficial-resale-of-event-tickets-policy",
@@ -330,7 +330,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "870fce842eb7bc8525184f8611c1fdad42eda9d1"
+        "snapshotId": "390c6c130f54d4cee1eccf7b582c87ee091ded0f"
       },
       {
         "id": "s-article-user-data-collection-policy",
@@ -345,7 +345,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c44203a9e9f6204d4689f41f5b265de5533a4ab6"
+        "snapshotId": "94144367c090a82cd55f564d237a2e5c8ec546f6"
       },
       {
         "id": "s-article-weapons-and-related-products-policy",
@@ -360,13 +360,8 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ce3f8efc4e81e3224dc832b79172564d8a353ee2"
+        "snapshotId": "80d1d7b38bd0de3af2bff7155558077b5e2f2197"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: net::ERR_NAME_NOT_RESOLVED at https://business.reddithelp.com/s/article/live-animals-and-animal-products-policy"
-      ]
-    }
+    ]
   }
 }
