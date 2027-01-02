@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2027-01-01T13:34:58.563Z",
+    "date": "2027-01-02T00:30:25.444Z",
     "serviceName": "Bluesky",
     "sourceDocuments": [
       {
@@ -12,11 +12,6 @@
         "mimeType": "text/html",
         "snapshotId": "179d791f3f271a8f50fd7303cc909f2854de40d4"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Network system error EAI_AGAIN occurred when trying to fetch 'https://bsky.social/about/support/community-guidelines'"
-      ]
-    }
+    ]
   }
 }
